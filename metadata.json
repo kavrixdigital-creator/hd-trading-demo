@@ -1,0 +1,6 @@
+{
+  "name": "HD Trading — Wholesale Fragrance & Packaging Catalogue",
+  "description": "Unofficial concept demo showcasing an interactive wholesale fragrance oils, perfume bottles, hardware, and private-label packaging quotation catalogue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
